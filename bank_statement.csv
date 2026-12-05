@@ -1,0 +1,9 @@
+transaction_id,date,description,amount
+TXN001,2026-12-01,Salary Credit,50000
+TXN002,2026-12-01,Amazon Payment,2500
+TXN003,2026-12-02,Electricity Bill,1800
+TXN004,2026-12-02,Restaurant Payment,1200
+TXN005,2026-12-03,UPI Transfer,3000
+TXN006,2026-12-03,Online Shopping,4500
+TXN006,2026-12-03,Online Shopping,4500
+TXN007,2026-12-04,Insurance Premium,2200
